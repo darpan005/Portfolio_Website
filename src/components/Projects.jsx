@@ -6,8 +6,9 @@ const projects = [
     {
     title: "JobTrack",
     description:
-      "A full-stack web application with a secure ASP.NET Core Web API backend and React frontend. Implements full CRUD operations, database management using Entity Framework Core, and complete API testing via Swagger and Postman.",
+      "A full-stack job application tracking system built with React and ASP.NET Core Web API. Features include JWT authentication, application management, status tracking, search, filtering, and user-specific data access.",
     github: "https://github.com/darpan005/JobTrack-.NET-",
+    demo: "https://job-track-net.vercel.app",
     image: "/projects/Job-app-track.png",
   },
 
@@ -16,20 +17,22 @@ const projects = [
     description:
       "A backend REST API designed for managing library records and resources. Built with clean architecture, robust CRUD endpoints, relational data handling via EF Core, and documented with Swagger.",
     github: "https://github.com/darpan005/LibraryAPI-.NET",
+    demo: "https://folio-library-qy8z.onrender.com/",
     image: "/projects/library-management.png",
   },
 
+
   {
-    title: "Rewind AI",
+    title: "Rewind AI(Hackethod_Project)",
     description:
       "An AI-powered web application built using React, Node.js, and Express.js that generates intelligent responses using AI APIs with a clean and responsive user interface.",
     github: "https://github.com/darpan005/Rewind_AI",
-    demo: "https://rewindai-ivory.vercel.app/",
+    demo: "https://rewindai-ivory.vercel.app",
     image: "/projects/rewind-ai.png",
   },
 
   {
-    title: "Job Application Tracker(MERN)",
+    title: "Job Application Tracker(Internship_Project)",
     description:
       "A React application that helps users organize and track job applications. Users can add, edit, delete, and manage application status using Local Storage.",
     github: "https://github.com/darpan005/Job_Application_Tracker",
