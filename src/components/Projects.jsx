@@ -3,7 +3,15 @@ import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 import "./Projects.css";
 
 const projects = [
-    {
+  {
+    title: "JobTrack",
+    description:
+      "TechSolutionsSupport – A customer support and ticket management REST API with role-based access for Customers, Agents, and Admins. Features include JWT authentication, ticket assignment, messaging, file attachments, and workload-based agent allocation.",
+    github: "https://github.com/darpan005/Tech-Solutions-Support",
+    image: "/projects/Job-app-track.png",
+  },
+
+  {
     title: "JobTrack",
     description:
       "A full-stack job application tracking system built with React and ASP.NET Core Web API. Features include JWT authentication, application management, status tracking, search, filtering, and user-specific data access.",
@@ -20,7 +28,6 @@ const projects = [
     demo: "https://folio-library-qy8z.onrender.com/",
     image: "/projects/library-management.png",
   },
-
 
   {
     title: "Rewind AI(Hackethod_Project)",
@@ -95,20 +102,12 @@ function Projects() {
               <p>{project.description}</p>
 
               <div className="project-links">
-                <a
-                  href={project.github}
-                  target="_blank"
-                  rel="noreferrer"
-                >
+                <a href={project.github} target="_blank" rel="noreferrer">
                   <FaGithub /> GitHub
                 </a>
 
                 {project.demo && (
-                  <a
-                    href={project.demo}
-                    target="_blank"
-                    rel="noreferrer"
-                  >
+                  <a href={project.demo} target="_blank" rel="noreferrer">
                     <FaExternalLinkAlt /> Live Demo
                   </a>
                 )}
