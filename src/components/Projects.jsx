@@ -4,11 +4,11 @@ import "./Projects.css";
 
 const projects = [
   {
-    title: "JobTrack",
+    title: "Tech Solutions Support",
     description:
       "TechSolutionsSupport – A customer support and ticket management REST API with role-based access for Customers, Agents, and Admins. Features include JWT authentication, ticket assignment, messaging, file attachments, and workload-based agent allocation.",
     github: "https://github.com/darpan005/Tech-Solutions-Support",
-    image: "/projects/Job-app-track.png",
+    image: "/projects/Tech-Solutions-Support.png",
   },
 
   {
