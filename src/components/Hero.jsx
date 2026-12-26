@@ -17,7 +17,7 @@ function Hero() {
       >
         <p className="greeting">Hi, I'm</p>
         <h1>Darpan Patel</h1>
-        <h2>.NET Developer | C# & ASP.NET Core</h2>
+        <h2>Full-Stack Developer | C# & ASP.NET Core</h2>
         <br></br>
         <p className="subtitle">Passionate about <b>C#</b> ,<b>ASP.NET</b> ,<b>Core Web APIs</b> ,<b>React</b> and <b>Full Stack</b> Development</p>
 
